@@ -17,12 +17,6 @@
 *.ai                 filter=lfs diff=lfs merge=lfs -text
 *.sketch             filter=lfs diff=lfs merge=lfs -text
 
-<<<<<<< HEAD
-=======
-# Keep Vite-imported site images in Git so production builds can bundle them.
-src/assets/*.png     -filter -diff -merge -text
-
->>>>>>> e8d0f73e55396c8b637f0ca617f818a64d900797
 # ---------------------------------------------------------------------------
 # Video
 # ---------------------------------------------------------------------------
@@ -150,9 +144,5 @@ src/assets/*.png     -filter -diff -merge -text
 *.stl                filter=lfs diff=lfs merge=lfs -text
 *.nc                 filter=lfs diff=lfs merge=lfs -text
 *.mat                filter=lfs diff=lfs merge=lfs -text
-<<<<<<< HEAD
-
 # Vite must receive the actual image bytes so it can bundle them for deployment.
 src/assets/**         -filter -diff -merge -text
-=======
->>>>>>> e8d0f73e55396c8b637f0ca617f818a64d900797
