@@ -829,7 +829,6 @@
   height: 100px;
   object-fit: cover;
   object-position: center 53%;
-  filter: brightness(0) invert(1);
 }
 
 .biz-footer-main p {
