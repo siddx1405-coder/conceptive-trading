@@ -857,6 +857,13 @@
   color: var(--biz-accent-bright);
 }
 
+.biz-cr-number {
+  color: var(--biz-accent-bright);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
 .biz-footer-bottom {
   min-height: 68px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -992,10 +999,10 @@
 
   .biz-contact-bar .container {
     justify-content: center;
+    text-align: center;
   }
 
-  .biz-contact-bar .container > span,
-  .biz-contact-bar a:first-child {
+  .biz-contact-bar .container > div {
     display: none;
   }
 

@@ -22,7 +22,7 @@ const config: BusinessPageConfig = {
   overviewTitle: "Workforce support.",
   overviewAccent: "Organized around your goals.",
   overview: [
-    "Conceptive Trading and Contracting supports clients by understanding operational requirements, coordinating workforce needs and maintaining clear communication between clients, workers and relevant service partners.",
+    "Conceptive Trading and Contracting WLL supports clients by understanding operational requirements, coordinating workforce needs and maintaining clear communication between clients, workers and relevant service partners.",
     "Our approach is responsive, organized and compliance-led, with careful attention to role requirements, schedules, work locations and site expectations.",
   ],
   values: [

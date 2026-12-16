@@ -24,7 +24,7 @@ const config: BusinessPageConfig = {
   overviewTitle: "Strong supply relationships.",
   overviewAccent: "Built around your business.",
   overview: [
-    "Conceptive Trading and Contracting is a Qatar-based business presenting foodstuff trading and supply as part of its commercial activities.",
+    "Conceptive Trading and Contracting WLL is a Qatar-based business presenting foodstuff trading and supply as part of its commercial activities.",
     "We support corporate buyers, retailers, restaurants, catering operators and other business customers through clear communication, responsible sourcing and service-focused coordination.",
   ],
   values: [

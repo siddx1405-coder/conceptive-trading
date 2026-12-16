@@ -6,6 +6,8 @@ import { CompanySwitcher } from "./CompanySwitcher";
 const EMAIL = "info@conceptivewll.com";
 const PHONE = "+974 4436 2672";
 const MOBILE = "+974 3000 2916";
+const COMPANY_NAME = "Conceptive Trading and Contracting WLL";
+const CR_NUMBER = "C.R. NO. 136240";
 const WHATSAPP_URL = "https://wa.me/97430002916";
 const MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=Conceptive+Trading+and+Contracting+Doha+Qatar";
@@ -73,7 +75,7 @@ export function BusinessPage({ config }: { config: BusinessPageConfig }) {
 
       <div className="biz-contact-bar">
         <div className="container">
-          <span>Doha, State of Qatar</span>
+          <span>{COMPANY_NAME} · {CR_NUMBER}</span>
           <div>
             <a href="tel:+97444362672">{PHONE}</a>
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
@@ -84,7 +86,7 @@ export function BusinessPage({ config }: { config: BusinessPageConfig }) {
       <header className="biz-header">
         <div className="container biz-header-inner">
           <Link to="/" className="biz-brand" aria-label="Conceptive home">
-            <img src={headerLogo} alt="Conceptive Trading and Contracting" />
+            <img src={headerLogo} alt={COMPANY_NAME} />
           </Link>
           <nav aria-label={`${config.companyLabel} navigation`}>
             <a href="#overview">About</a>
@@ -313,7 +315,7 @@ export function BusinessPage({ config }: { config: BusinessPageConfig }) {
       <footer className="biz-footer">
         <div className="container biz-footer-main">
           <div>
-            <img src={logo} alt="Conceptive Trading and Contracting" />
+            <img src={logo} alt={COMPANY_NAME} />
             <p>{config.companyLabel} services delivered with professional coordination across Qatar.</p>
           </div>
           <div>
@@ -329,10 +331,11 @@ export function BusinessPage({ config }: { config: BusinessPageConfig }) {
             <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">
               {MOBILE}
             </a>
+            <span className="biz-cr-number">{CR_NUMBER}</span>
           </div>
         </div>
         <div className="container biz-footer-bottom">
-          <span>© {new Date().getFullYear()} Conceptive Trading and Contracting.</span>
+          <span>© {new Date().getFullYear()} {COMPANY_NAME}. {CR_NUMBER}</span>
           <span>
             Made by{" "}
             <a href="https://www.xenosysweb.com/" target="_blank" rel="noreferrer">

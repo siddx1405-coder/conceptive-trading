@@ -16,6 +16,8 @@ import { CompanySwitcher } from "./components/CompanySwitcher";
 const EMAIL = "info@conceptivewll.com";
 const PHONE = "+974 4436 2672";
 const MOBILE = "+974 3000 2916";
+const COMPANY_NAME = "Conceptive Trading and Contracting WLL";
+const CR_NUMBER = "C.R. NO. 136240";
 const WHATSAPP_URL = "https://wa.me/97430002916";
 const MAP_URL =
   "https://www.google.com/maps/search/?api=1&query=Conceptive+Contracting+WLL+Doha+Qatar";
@@ -224,7 +226,7 @@ export function ConstructionPage() {
       <CompanySwitcher />
       <div className="topbar">
         <div className="container topbar-inner">
-          <span className="cr-number">C.R. NO. 136240</span>
+          <span><span className="company-name">{COMPANY_NAME}</span> <span className="cr-number">{CR_NUMBER}</span></span>
           <div className="topbar-links">
             <a href={`mailto:${EMAIL}`}>
               <Icon name="email" size={15} /> {EMAIL}
@@ -239,8 +241,8 @@ export function ConstructionPage() {
 
       <header className="header">
         <div className="container header-inner">
-          <a href="#home" className="brand" aria-label="Conceptive Contracting home">
-            <img src={headerLogo} alt="Conceptive Contracting" />
+          <a href="#home" className="brand" aria-label={`${COMPANY_NAME} home`}>
+            <img src={headerLogo} alt={COMPANY_NAME} />
           </a>
           <nav className="desktop-nav" aria-label="Main navigation">
             {navItems.map((item) => (
@@ -367,7 +369,7 @@ export function ConstructionPage() {
               <em>Delivering with pride.</em>
             </h2>
             <p className="lead">
-              Conceptive Contracting is a Doha-based general contracting company serving government,
+              {COMPANY_NAME} is a Doha-based general contracting company serving government,
               private, commercial and residential clients across Qatar.
             </p>
             <p>
@@ -658,7 +660,7 @@ export function ConstructionPage() {
       <footer>
         <div className="container footer-main">
           <div className="footer-brand">
-            <img src={logo} alt="Conceptive Contracting" />
+            <img src={logo} alt={COMPANY_NAME} />
             <p>Professional contracting and civil works delivered across the State of Qatar.</p>
           </div>
           <div className="footer-column">
@@ -687,11 +689,11 @@ export function ConstructionPage() {
             <a href={MAP_URL} target="_blank" rel="noreferrer">
               Doha, State of Qatar
             </a>
-            <strong>C.R. No. 136240</strong>
+            <strong>{CR_NUMBER}</strong>
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© {new Date().getFullYear()} Conceptive Contracting. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} {COMPANY_NAME}. All rights reserved.</span>
           <span>
             Made by{" "}
             <a href="https://www.xenosysweb.com/" target="_blank" rel="noreferrer">
@@ -707,7 +709,7 @@ export function ConstructionPage() {
         href={WHATSAPP_URL}
         target="_blank"
         rel="noreferrer"
-        aria-label={`WhatsApp Conceptive Contracting on ${MOBILE}`}
+        aria-label={`WhatsApp ${COMPANY_NAME} on ${MOBILE}`}
       >
         <Icon name="whatsapp" size={25} />
         <span>WhatsApp us</span>

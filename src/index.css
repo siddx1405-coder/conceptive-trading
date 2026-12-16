@@ -68,6 +68,11 @@
 
 .cr-number {
   color: var(--orange);
+  margin-left: 14px;
+}
+
+.company-name {
+  color: #fff;
 }
 
 .topbar-links,
